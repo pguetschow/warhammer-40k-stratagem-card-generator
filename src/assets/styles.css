@@ -475,10 +475,10 @@ a {
 }
 
 .phase-icon-wrap {
-    flex: 0 0 27px;
     width: 27px;
-    height: 27px;
     display: grid;
+    grid-template-rows: 27px auto;
+    row-gap: 2px;
     place-items: center
 }
 
@@ -488,6 +488,16 @@ a {
     fill: #f4f6ed !important;
     color: #f4f6ed !important;
     filter: drop-shadow(0 0 2px rgba(144,184,120,.9)) drop-shadow(0 0 5px rgba(144,184,120,.55))
+}
+
+.phase-label {
+    font-size: 8px;
+    font-weight: 700;
+    line-height: 1;
+    white-space: nowrap;
+    text-align: center;
+    color: #f4f6ed;
+    text-shadow: 0 0 2px rgba(144,184,120,.9), 0 0 5px rgba(144,184,120,.55)
 }
 
 /*
@@ -512,6 +522,12 @@ a {
     display: grid;
     place-items: center;
     overflow: visible
+}
+
+/* Inside the rail's icon grid the badge + its label form one unit; the standalone
+   badge margins would throw off the label's offset, so drop them there. */
+.phase-icon-wrap .diamond {
+    margin: 0
 }
 
 .diamond--down {
