@@ -3,10 +3,14 @@
     <div class="rail-icons">
       <div v-for="(p,i) in phases" :key="i" class="phase-icon-wrap">
         <component :is="iconComponent(p)"/>
+        <span class="phase-label">{{ labelFor(p) }}</span>
       </div>
-      <Diamond :shape="badgeShape" color="#f4f6ed">
-        <SkullIcon/>
-      </Diamond>
+      <div class="phase-icon-wrap">
+        <Diamond :shape="badgeShape" color="#f4f6ed">
+          <SkullIcon/>
+        </Diamond>
+        <span class="phase-label">{{ diaText(badgeShape) }}</span>
+      </div>
     </div>
     <div
         :class="{ 'rail-motif-b': railMotif === 'b' }"
@@ -39,5 +43,20 @@ function iconComponent(p: string) {
   if (p === 'charge') return ChargeIcon;
   if (p === 'any') return CheckIcon;
   return SwordsIcon
+}
+
+function diaText(p: string) {
+  if (p === 'up') return 'THEIR';
+  if (p === 'down') return 'MY';
+  return 'EITHER'
+}
+
+function labelFor(p: string) {
+  if (p === 'command') return 'CMD';
+  if (p === 'movement') return 'MOVE';
+  if (p === 'shooting') return 'SHOOT';
+  if (p === 'charge') return 'CHRG';
+  if (p === 'any') return 'ANY';
+  return 'FGHT'
 }
 </script>
