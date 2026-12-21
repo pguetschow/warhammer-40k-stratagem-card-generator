@@ -2,7 +2,7 @@
   "edition": "11",
   "editionLabel": "11th Edition",
   "sourceUrl": "https://wahapedia.ru/wh40k11ed/the-rules/data-export/",
-  "lastUpdate": "2026-10-21 16:06:23",
+  "lastUpdate": "2026-12-19 23:15:11",
   "factionGroups": {
     "Forces of the Imperium": [
       "Adepta Sororitas",
@@ -768,7 +768,7 @@
               },
               {
                 "label": "WHILE MOVING:",
-                "html": "Set up each model in your unit: <b>(1)</b> Wholly within the <b>set-up distance</b> of that <b>TRANSPORT</b>, and as close as possible to that <b>TRANSPORT</b>. <b>OR: (2)</b> If the above is not possible while remaining <b>unengaged</b>, set up that model wholly within the <b>set-up distance</b> of that <b>TRANSPORT</b>, as close as possible to that <b>TRANSPORT</b>, and <b>engaged</b>. Each model that still cannot be set up is <b>destroyed</b>."
+                "html": "Set up each model in your unit: <b>(1)</b> Wholly within the <b>set-up distance</b> of that <b>TRANSPORT</b>, and within 3\" of that <b>TRANSPORT</b> if possible. <b>OR: (2)</b> If the above is not possible while remaining <b>unengaged</b>, set up that model wholly within the <b>set-up distance</b> of that <b>TRANSPORT</b>, within 3\" of that <b>TRANSPORT</b> if possible, and <b>engaged</b>. Each model that cannot be set up in this way is <b>destroyed</b>."
               },
               {
                 "label": "AFTER MOVING:",
@@ -1851,7 +1851,7 @@
             ],
             "when": "Your Command phase.",
             "target": "One friendly Adeptus Custodes Terminator unit that has 2+ models.",
-            "effect": "Your unit is split into separate units, each containing <u>one</u> model. These new units each have a starting strength of 1.",
+            "effect": "One model remains in your unit (that model must be a <b>CHARACTER</b> model if your unit is an <b>attached</b> unit), and the remaining models in your unit are split into separate new units, each containing one model. These units (including your original unit) each have a <b>starting strength</b> of 1. Any ‘once per battle’ abilities your original unit has already used <u>cannot</u> be used again by the new units.<br><br><i>The new units do not have any of the persisting effects of your original unit (e.g. if your unit was selected as an enemy Blade Champion’s <b>mark</b>, only your original unit is that unit's <b>mark</b>). Models from your original unit that had lost any wounds do not regain any lost wounds, models with <b>enhancements</b> still have those <b>enhancements</b>, and if one of those models was your WARLORD, that model is still your <b>WARLORD</b>.</i>",
             "restrictions": ""
           },
           {
@@ -3118,7 +3118,7 @@
               "shooting",
               "fight"
             ],
-            "when": "Your opponent’s Shooting phase orthe Fight phase, just after an enemy unit has selected its targets.",
+            "when": "Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.",
             "target": "One SICARIAN, PTERAXII or SYDONIAN unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
             "effect": "Until the end of the phase, models in your unit have the Feel No Pain 5+ ability.",
             "restrictions": ""
@@ -3346,11 +3346,11 @@
             "sections": [
               {
                 "label": "TRIGGER:",
-                "html": "When an eligible Vehicle unit from your army is selected to make an Advance move."
+                "html": "When an eligible Vehicle unit from your army is selected to make a Normal move."
               },
               {
                 "label": "EFFECT:",
-                "html": "Until the end of the turn, Ranged weapons equipped by this unit have the [ASSAULT] ability."
+                "html": "Until the end of the phase, add D6+1\" to the Move characteristic of models in that unit."
               }
             ]
           },
@@ -3676,7 +3676,7 @@
             "id": "000009920005",
             "name": "PARTING THE VEIL",
             "flavor": "In the moment of transcendent glory, before the Ynnari give their essence to their god, they fight harder than ever to take the foe with them to death.",
-            "cp": 2,
+            "cp": 1,
             "type": "Strategic Ploy Stratagem",
             "group": "AELDARI - Devoted of Ynnead",
             "timing": "anyTurn",
@@ -4332,7 +4332,7 @@
             ],
             "when": "Your Movement phase.",
             "target": "One Asuryani Infantry unit from your army (excluding Wraith Construct units) that has not been selected to move this phase, was not set up on the battlefield this phase, and is within 9\" of one or more friendly Asuryani Psyker models.",
-            "effect": "<ul><li>Place your unit in strategic reserves.</li><li>Your unit has Deep Strike.</li><li>Your unit must make an ingress move this phase.</li></ul>",
+            "effect": "<ul><li>Place your unit in strategic reserves.</li><li>Your unit has Deep Strike.</li><li>Your unit must make an ingress move this phase (including in your first turn).</li></ul>",
             "restrictions": "Until the end of the phase, your unit is not eligible to be selected to move."
           }
         ],
@@ -8983,7 +8983,7 @@
             "phases": [
               "movement"
             ],
-            "when": "Start of the Reinforcements step of your opponent’s Movement phase.",
+            "when": "Start of your opponent’s Movement phase.",
             "target": "One <b>HERETIC ASTARTES</b> unit from your army.",
             "effect": "Until the end of the phase, enemy units that are set up on the battlefield from Reserves cannot be set up within 12\" horizontally of your unit.",
             "restrictions": ""
@@ -9215,7 +9215,7 @@
             ],
             "when": "Start of your opponents Charge phase.",
             "target": "One <b>HERETIC ASTARTES</b> unit from your army.",
-            "effect": "Until the end of the phase, each time an enemy unit selects your unit as a target of a charge, subtract 2 from the Charge roll (this is not cumulative with any other negative modifiers to that Charge roll).",
+            "effect": "Until the end of the phase, each time an enemy unit selects your unit as a target of a charge, subtract 1 from the Charge roll (this is not cumulative with any other negative modifiers to that Charge roll).",
             "restrictions": ""
           },
           {
@@ -9896,7 +9896,7 @@
             ],
             "when": "Your opponent’s Movement phase, when an enemy unit (excluding <b>MONSTER</b> and <b>VEHICLES</b>) is selected to Fall Back.",
             "target": "One HERETIC ASTARTES DAEMON VEHICLE or Vashtorr the Arkifane unit from your army that is within Engagement Range of that enemy unit.",
-            "effect": "Until the end of the phase, each time an enemy unit (excluding <b>MONSTERS</b> and <b>VEHICLES</b>) that is within Engagement Range of your unit Falls Back, all models in that enemy unit must take a Desperate Escape test. When doing so, of that enemy unit is Battle-shocked, substract 1 from each of those tests.",
+            "effect": "Until the end of the phase, each time an enemy unit (excluding <b>MONSTERS</b> and <b>VEHICLES</b>) that is within Engagement Range of your unit Falls Back, all models in that enemy unit must take a Desperate Escape test. When doing so, if that enemy unit is Battle-shocked, substract 1 from each of those tests.",
             "restrictions": ""
           },
           {
@@ -10798,7 +10798,7 @@
             ],
             "when": "Your opponent’s Shooting phase, just after an enemy unit has selected its targets.",
             "target": "One Death Guard unit from your army that was selected as the target of one or more of the attacking unit’s attacks, and one friendly Poxwalkers unit within 3\" of your unit and visible to both your unit and the attacking unit.",
-            "effect": "Until the end of the phase, each time you would allocate an attack to a model in your <b>DEATH GUARD</b> unit, if your <b>POXWALKERS</b> unit is visible to the attacking model and is an eligible target for that attack, no saving throw is made for that attack; instead a number of <b>POXWALKERS</b> from your <b>POXWALKERS</b> unit equal to the Damage characteristic of that attack are destroyed.",
+            "effect": "When an enemy unit is making attacks, at the end of the Wound Rolls step, if those attacks target that <b>DEATH GUARD</b> unit and if your <b>POXWALKERS</b> unit is <b>visible</b> to the attacking unit, your opponent does the following:<ul><li>Select one wound.</li><li>End the attack sequence for that wound.</li><li>A number of models in your <b>POXWALKERS</b> unit equal to that attack’s <b>D</b> are destroyed.</li></ul>Your opponent repeats these steps until there are no wounds to resolve, or until your <b>POXWALKERS</b> unit is <b>destroyed</b> (whichever happens first). When your <b>POXWALKERS</b> unit is <b>destroyed</b>, the attack sequence continues for any remaining attacks.",
             "restrictions": ""
           },
           {
@@ -11274,18 +11274,18 @@
         "Exhibition of Slaughter": [
           {
             "id": "000011033004",
-            "name": "ACROBATIC DISPLAY",
-            "flavor": "Moving so quickly they seem to blur, the Wyches evade incoming fire with contemptuous elegance.",
+            "name": "ARCHDISRUPTOR DARTS",
+            "flavor": "A flurry of these corrupted psychocrystalline slivers, flung as the gladiators close with the largest prey, can prove deadly. The disruptive sting of individual shards arcs between them, capable of crippling delicate systems and frying dense ganglia.",
             "cp": 1,
             "type": "Exhibition of Slaughter Stratagem",
             "group": "DRUKHARI - Exhibition of Slaughter",
-            "timing": "oppTurn",
+            "timing": "yourTurn",
             "phases": [
-              "shooting"
+              "charge"
             ],
-            "when": "Your opponent’s Shooting phase, when an enemy unit targets a friendly WYCH CULT unit.",
+            "when": "Your Charge phase, when a friendly WYCH CULT unit ends a charge move.",
             "target": "That <b>WYCH CULT</b> unit.",
-            "effect": "Your unit has 5+ InSv.",
+            "effect": "Select one enemy <b>MONSTER</b>/<b>VEHICLE</b> unit engaged with your unit and roll six D6:<ul><li>For each 4+, that enemy unit suffers 1 mortal wound.</li></ul>",
             "restrictions": ""
           },
           {
@@ -11402,7 +11402,7 @@
             ],
             "when": "Fight phase, just after an enemy unit has selected its targets.",
             "target": "One Kabal or Blades for Hire unit from your army that was selected as the target of one or more of the attacking unit’s attacks, and one friendly Drukhari unit (excluding Vehicles).",
-            "effect": "Until the end of the phase, each time you would allocate an attack to a model in your <b>KABAL</b> or <b>BLADES FOR HIRE</b> unit, if your <b>DRUKHARI</b> unit is within Engagement Range of the attacking model, no saving throw is made for that attack; instead, your <b>DRUKHARI</b> unit suffers a number of mortal wounds equal to the Damage characteristic of that attack.",
+            "effect": "When an enemy unit is making attacks, at the end of the Wound Rolls step, if those attacks target that <b>KABAL</b> or <b>BLADES FOR HIRE</b> unit and if your <b>DRUKHARI</b> unit is engaged with the attacking unit, your opponent does the following:<ul><li>Select one wound.</li><li>End the attack sequence for that wound.</li><li>Your <b>DRUKHARI</b> unit suffers a number of mortal wounds equal to that attack’s <b>D</b>.</li></ul>Your opponent repeats these steps until there are no wounds to resolve, or until your <b>DRUKHARI</b> unit is destroyed (whichever happens first). When your <b>DRUKHARI</b> unit is <b>destroyed</b>, the attack sequence continues for any remaining attacks.",
             "restrictions": ""
           },
           {
@@ -12154,18 +12154,19 @@
           },
           {
             "id": "000011041002",
-            "name": "SALTING THE WOUND",
-            "flavor": "Confusion, terror, and panic are triggers for a Haemonculus’ Engines of Pain, which stimulate them to drive their evil augmentations even deeper into the foe.",
+            "name": "SACRIFICIAL SLOUGHSKIN",
+            "flavor": "Additional layers of deadened skin and gritty cartilage worked into the Haemonculi’s creations serve to absorb damage, sloughing away in greasy scads and regrowing almost instantly.",
             "cp": 1,
             "type": "Tools of Torment Stratagem",
             "group": "DRUKHARI - Tools of Torment",
             "timing": "anyTurn",
             "phases": [
+              "shooting",
               "fight"
             ],
-            "when": "Fight phase, when a friendly CRONOS/TALOS unit is selected to fight.",
-            "target": "That <b>CRONOS/TALOS</b> unit.",
-            "effect": "Your unit’s attacks that target a battle-shocked unit have [DEVASTATING WOUNDS].",
+            "when": "Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly HAEMONCULUS COVENS unit.",
+            "target": "That <b>HAEMONCULUS COVENS</b> unit.",
+            "effect": "Attacks that target your unit have -1 <b>AP</b> until that enemy unit has attacked.",
             "restrictions": ""
           },
           {
@@ -12181,7 +12182,7 @@
             ],
             "when": "Your Movement phase, when a friendly HAEMONCULUS COVENS unit is selected to make a fall-back move.",
             "target": "That <b>HAEMONCULUS COVENS</b> unit.",
-            "effect": "That move does not prevent your unit from being eligible to declare a charge.",
+            "effect": "That move does not prevent your unit from being eligible to shoot and eligible to declare a charge.",
             "restrictions": ""
           }
         ]
@@ -13644,7 +13645,7 @@
             "id": "000009068003",
             "name": "PRIMED AND READIED",
             "flavor": "The broodkin have been trained and equipped for this moment, with weapons readied for Ascension.",
-            "cp": 2,
+            "cp": 1,
             "type": "Battle Tactic Stratagem",
             "group": "GENESTEALER CULTS - Host of Ascension",
             "timing": "anyTurn",
@@ -13652,9 +13653,9 @@
               "shooting",
               "fight"
             ],
-            "when": "Your Shooting phase or the Fight phase.",
-            "target": "One <b>GENESTEALER CULTS</b> units from your army that has not been selected to shoot or fight this phase.",
-            "effect": "Until the end of the phase, each time a model in your unit makes an attack, a Critical Hit is scored on an unmodified Hit roll of 5+, instead of only a 6.",
+            "when": "Your Shooting phase or the Fight phase, when a friendly <b>GENESTEALER CULTS</b> unit is selected to attack.",
+            "target": "That <b>GENESTEALER CULTS</b> unit.",
+            "effect": "Your unit’s attacks have +1 <b>S</b>.",
             "restrictions": ""
           },
           {
@@ -13784,9 +13785,9 @@
             "phases": [
               "shooting"
             ],
-            "when": "Your Shooting phase.",
-            "target": "One Genestealer Cults Mounted or Genestealer Cults Vehicle unit from your army that has not been selected to shoot this phase.",
-            "effect": "Until the end of the phase, ranged weapons equipped by models in your unit have the [LETHAL HITS] ability while targeting an enemy unit within 18\".",
+            "when": "Your Shooting phase, when a friendly GENESTEALER CULTS MOUNTED/VEHICLE unit is selected to shoot.",
+            "target": "That <b>GENESTEALER CULTS MOUNTED</b>/<b>VEHICLE</b> unit.",
+            "effect": "Your unit’s ranged attacks that target an enemy unit within 18\" have:<ul><li>[LETHAL HITS].</li><li>[SUSTAINED HITS 1].</li></ul>",
             "restrictions": ""
           },
           {
@@ -15452,9 +15453,9 @@
             "phases": [
               "shooting"
             ],
-            "when": "Your Shooting phase, just after a Brôkhyr, Ironkin Steeljacks or Arkanyst Evaluator unit from your army has shot.",
-            "target": "That <b>BRÔKHYR</b>, <b>IRONKIN STEELJACKS</b> or <b>ARKANYST EVALUATOR</b> unit.",
-            "effect": "If your unit Remained Stationary in your Movement phase this turn, it can make a Normal move.",
+            "when": "Your Shooting phase, when a friendly BRÔKHYR/IRONKIN STEELJACKS unit has shot.",
+            "target": "That <b>BRÔKHYR</b>/<b>IRONKIN STEELJACKS</b> unit.",
+            "effect": "<ul><li>If your unit is unengaged, your unit can make a normal move of up to 5\", and must end that move within range of an objective.</li><li>Your unit is not eligible to declare a charge or embark within a TRANSPORT until the end of the turn.</li></ul>",
             "restrictions": ""
           },
           {
@@ -15477,16 +15478,16 @@
             "id": "000010452002",
             "name": "UNWAVERING ACCURACY",
             "flavor": "Besides offering stable fire platforms, exoframes have multiple targeting and sensor subsystems that cut through foes' duplicitous evasion.",
-            "cp": 2,
+            "cp": 1,
             "type": "Battle Tactic Stratagem",
             "group": "LEAGUES OF VOTANN - Hearthfyre Arsenal",
             "timing": "yourTurn",
             "phases": [
               "shooting"
             ],
-            "when": "Your Shooting phase.",
-            "target": "One Brôkhyr Thunderkyn unit from your army that has not been selected to shoot this phase.",
-            "effect": "Until the end of the phase, each time a model in your unit makes an attack, you can ignore any or all modifiers to the following: that attack’s Ballistic Skill characteristic; the Hit roll; the Wound roll; that attack’s Armour Penetration characteristic.",
+            "when": "Your Shooting phase, when a friendly BRÔKHYR/IRONKIN STEELJACKS unit is selected to shoot.",
+            "target": "That <b>BRÔKHYR</b>/<b>IRONKIN STEELJACKS</b> unit.",
+            "effect": "Your unit’s attacks can ignore modifiers to:<ul><li><b>BS</b>.</li><li>Hit rolls.</li><li>If you spend 1YP, wound rolls.</li></ul>",
             "restrictions": ""
           },
           {
@@ -15799,9 +15800,9 @@
             "phases": [
               "shooting"
             ],
-            "when": "Your opponent’s Shooting phase, just after an enemy unit has selected its targets.",
-            "target": "One Leagues of Votann Infantry or Leagues of Votann Mounted unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
-            "effect": "Until the end of the phase, your unit has the Stealth ability and each time a ranged attack targets your unit, models in your unit have the Benefit of Cover against that attack.",
+            "when": "Your Shooting phase,when a friendly <b>LEAGUES OF VOTANN</b> unit has shot.",
+            "target": "That <b>LEAGUES OF VOTANN</b> unit.",
+            "effect": "Those attacks do not prevent your unit from being eligible to start an action.",
             "restrictions": ""
           },
           {
@@ -17775,8 +17776,8 @@
               "shooting"
             ],
             "when": "Your opponent’s Shooting phase, when an enemy unit targets a friendly Orks Infantry unit (excluding Gretchin units).",
-            "target": "One friendly Gretchin unit within 3\" of that <b>ORKS INFANTRY</b> unit.",
-            "effect": "When a hit roll for that enemy unit’s ranged attacks that target that <b>ORKS</b> unit results in a hit, if a model in your <b>GRETCHIN</b> unit is on the battlefield, end the attack sequence for that attack and your <b>GRETCHIN</b> unit suffers 1 mortal wound.",
+            "target": "One friendly <b>GRETCHIN</b> unit within 3\" of that <b>ORKS INFANTRY</b> unit.",
+            "effect": "When an enemy unit is making attacks, at the end of the Hit Rolls step, if those attacks target that <b>ORKS INFANTRY</b> unit, your opponent does the following:<ul><li>Select one hit.</li><li>End the attack sequence for that hit.</li><li>Your <b>GRETCHIN</b> unit suffers one <b>mortal wound</b>.</li></ul>Your opponent repeats these steps until there are no hits to resolve, or until your <b>GRETCHIN</b> unit is <b>destroyed</b> (whichever happens first). When your <b>GRETCHIN</b> unit is <b>destroyed</b>, the attack sequence continues for any remaining hits.",
             "restrictions": ""
           },
           {
@@ -18039,9 +18040,9 @@
             "phases": [
               "shooting"
             ],
-            "when": "Your Shooting phase, when a friendly unengaged Breaka Boyz/Flash Gitz/Tankbustas unit has shot.",
-            "target": "That <b>BREAKA BOYZ</b>/<b>FLASH GITZ</b>/<b>TANKBUSTAS</b> unit.",
-            "effect": "<ul><li>Your unit can make a normal move of up to 6\", and must end that move within range of an objective.</li><li>Your unit is <u>not</u> eligible to declare a charge until the end of the turn.</li></ul>",
+            "when": "Your Shooting phase, when a friendly <b>unengaged</b> Breaka Boyz/Flash Gitz/Tankbustas unit has shot.",
+            "target": "That Breaka <b>BOYZ</b>/<b>FLASH GITZ</b>/<b>TANKBUSTAS</b> unit.",
+            "effect": "<ul><li>Your unit can make a <b>normal move</b> of up to 6\", and must end that move within range of an <b>objective</b>.</li><li>Your unit is not <b>eligible to declare a charge</b> or embark within a Transport until the end of the turn.</li></ul>",
             "restrictions": ""
           },
           {
@@ -18829,8 +18830,8 @@
               "movement"
             ],
             "when": "Start of your Movement phase.",
-            "target": "One Titanic Chaos Knights unit from your army and up to three friendly War Dog units within 6\" of that Titanic Chaos Knights unit.",
-            "effect": "Until the end of the phase, each time one of those War Dog units makes a Normal, Advance or Fall Back move, its models can move through models and terrain features. When doing so, they can move within Engagement Range of such models but cannot end that move within Engagement Range of them, and any Desperate Escape test is automatically passed.",
+            "target": "One Titanic Chaos Knights unit from your army and up to three friendly War Dog units within 9\" of that <b>TITANIC CHAOS KNIGHTS</b> unit.",
+            "effect": "Your <b>WAR DOG</b> units have MOBILE.",
             "restrictions": ""
           },
           {
@@ -18863,7 +18864,7 @@
             ],
             "when": "Start of your Shooting phase or the start of the Fight phase.",
             "target": "One Titanic Chaos Knights unit from your army, and up to two friendly War Dog units, that have not been selected to shoot or fight this phase.",
-            "effect": "Select one enemy unit that is an eligible target for each of those <b>CHAOS KNIGHTS</b> units. Until the end of the phase, each time one of those Chaos Knights units is selected to shoot or fight, if that enemy unit is an eligible target, you can only select that enemy unit as the target for all of those attacks and those attacks have the [SUSTAINED HITS 1] ability.",
+            "effect": "Select one enemy unit that is an eligible target for each of those <b>CHAOS KNIGHTS</b> units. Until the end of the phase, each time one of those <b>CHAOS KNIGHTS</b> units is selected to shoot or fight, attacks that target that enemy unit have [SUSTAINED HITS 1].",
             "restrictions": ""
           }
         ],
@@ -19167,17 +19168,17 @@
         ],
         "Lords of Dread": [
           {
-            "id": "000010309002",
+            "id": "000010309006",
             "name": "CLAIMED FOR THE DARK GODS",
             "flavor": "The Fallen Noble dedicates their latest conquest to the Dark Gods in hope of reward.",
             "cp": 1,
             "type": "Epic Deed Stratagem",
             "group": "CHAOS KNIGHTS - Lords of Dread",
-            "timing": "anyTurn",
+            "timing": "yourTurn",
             "phases": [
-              "command"
+              "movement"
             ],
-            "when": "Start of your Command phase.",
+            "when": "End of your Movement phase.",
             "target": "One Chaos Knights Character unit from your army that is within range of one or more objective markers you control.",
             "effect": "Select one of those objective markers. That objective marker remains under your control, with a Level of Control of 5 (unless it would otherwise be higher), until your opponent’s Level of Control over that objective marker is greater than yours at the end of a phase.",
             "restrictions": ""
@@ -19199,7 +19200,7 @@
             "restrictions": ""
           },
           {
-            "id": "000010309004",
+            "id": "000010309003",
             "name": "RUNES OF DISDAIN",
             "flavor": "Inscribed into the Knight suit’s servo-skeleton, these markings channel the pilot’s contempt for the foe and manifest it as a sorcerous aura of defence.",
             "cp": 2,
@@ -19216,7 +19217,7 @@
             "restrictions": ""
           },
           {
-            "id": "000010309003",
+            "id": "000010309002",
             "name": "SPITEFUL DEMISE",
             "flavor": "Determined that tales will be told of their spectacular end, the Fallen Noble overloads the internal generators of their Knight suit, hoping to take their enemy with them into oblivion.",
             "cp": 1,
@@ -19232,7 +19233,7 @@
             "restrictions": ""
           },
           {
-            "id": "000010309005",
+            "id": "000010309004",
             "name": "TITANIC DUEL",
             "flavor": "The Chaos Knights engage in duels not for honour, but to assert their absolute dominance over the battlefield.",
             "cp": 1,
@@ -19249,7 +19250,7 @@
             "restrictions": ""
           },
           {
-            "id": "000010309006",
+            "id": "000010309005",
             "name": "TROPHY HUNTER",
             "flavor": "To these Fallen Nobles, each new foe chased down is another opportunity to claim gory trophies.",
             "cp": 1,
@@ -20789,7 +20790,7 @@
             ],
             "when": "Your Shooting phase or the Fight phase when a friendly <b>ADEPTUS ASTARTES</b> unit is selected to attack.",
             "target": "That <b>ADEPTUS ASTARTES</b> unit.",
-            "effect": "Your unit’s attacks have [SUSTAINED HITS 1].<br><br><b>SECONDARY EFFECT:</b><ul><li>If your unit is a <b>VEHICLE</b> unit, have +1 to wound rolls.</li></ul>",
+            "effect": "Your unit’s attacks have [SUSTAINED HITS 1].",
             "restrictions": ""
           },
           {
@@ -21060,7 +21061,7 @@
           },
           {
             "id": "000010270002",
-            "name": "UNBRIDLED FEROICITY",
+            "name": "UNBRIDLED FEROCITY",
             "flavor": "The Space Wolves fight with a savage fury that enables them to overcome even the most resilient targets.",
             "cp": 1,
             "type": "Saga of the Beastslayer Stratagem",
@@ -22077,7 +22078,7 @@
             "phases": [
               "movement"
             ],
-            "when": "Your Movement phase, when a friendly KROOT/VESPID STINGWINGS unit is selected to make an advance move.",
+            "when": "Your Movement phase, when a friendly KROOT/VESPID STINGWINGS unit ends an advance move.",
             "target": "That <b>KROOT/VESPID STINGWINGS</b> unit.",
             "effect": "That move does not prevent your unit from being eligible to declare a charge.",
             "restrictions": ""
@@ -22096,7 +22097,7 @@
             ],
             "when": "Your Shooting phase or the Fight phase, when a friendly KROOT/VESPID STINGWINGS unit is selected to attack.",
             "target": "That <b>KROOT/VESPID STINGWINGS</b> unit.",
-            "effect": "Your unit’s attacks have +1 <b>AP</b>.",
+            "effect": "Your unit’s attacks have +1 <b>AP</b> and <b>S</b>.",
             "restrictions": ""
           },
           {
@@ -22194,9 +22195,9 @@
             "phases": [
               "charge"
             ],
-            "when": "Your opponent's charge phase, just after an enemy unit has selected its charge target.",
+            "when": "Your opponent’s charge phase, just after an enemy unit has selected its charge target.",
             "target": "One T’AU EMPIRE GRENADES unit from your army that was selected as one of the targets of that charge.",
-            "effect": "That enemy unit must immediately take a Battle-shock test, and until the end of the phase, subtract 2 from Charge rolls made for that enemy unit.",
+            "effect": "That enemy unit must immediately take a Battle-shock test, and until the end of the phase, subtract 1 from Charge rolls made for that enemy unit.",
             "restrictions": "You cannot target a unit that is within Engagement Range of one or more enemy units."
           },
           {
@@ -22745,7 +22746,7 @@
               "fight"
             ],
             "when": "End of your opponent’s Fight phase.",
-            "target": "Up to two Scintillating Legions units from your army (excluding Monsters), or one Scintillating Legions Monster unit from your army, if all of those units are more than 6\" horizontally away from all enemy units.",
+            "target": "Up to two Scintillating Legions units from your army (excluding Monsters), or one Scintillating Legions Monster unit from your army, if all of those units are more than 3\" horizontally away from all enemy units.",
             "effect": "Remove those units from the battlefield and place them into Strategic Reserves.",
             "restrictions": ""
           },
@@ -23192,7 +23193,7 @@
             ],
             "when": "Start of the Fight phase.",
             "target": "One friendly engaged THOUSAND SONS PSYKER unit.",
-            "effect": "Start of the Fight phase. One friendly engaged Thousand Sons Psyker unit. Select one enemy unit engaged with your unit. Roll six D6: For each 4+, that enemy unit suffers 1 mortal wound.",
+            "effect": "Select one enemy unit <b>engaged</b> with your unit. Roll six D6: For each 4+, that enemy unit suffers 1 mortal wound.",
             "restrictions": ""
           },
           {
@@ -23914,22 +23915,6 @@
             "restrictions": ""
           },
           {
-            "id": "000008422007",
-            "name": "MASSIVE IMPACT",
-            "flavor": "Employing their sheer bulk and vicious chitinous horns and spikes, the largest Tyranids crash headlong through the foe, often with devastating results.",
-            "cp": 1,
-            "type": "Epic Deed Stratagem",
-            "group": "TYRANIDS - Crusher Stampede",
-            "timing": "yourTurn",
-            "phases": [
-              "charge"
-            ],
-            "when": "Your Charge phase, just after a Tyranids Monster model from your army ends a Charge move.",
-            "target": "That <b>TYRANIDS MONSTER</b> model.",
-            "effect": "Select one enemy unit within Engagement Range of your model and roll six D6: for each 4+, that enemy unit suffers 1 mortal wound.",
-            "restrictions": ""
-          },
-          {
             "id": "000008422003",
             "name": "RAMPAGING MONSTROSITIES",
             "flavor": "Tyranid monsters have reserves of energy that they unleash in waves of devastating fury.",
@@ -23962,6 +23947,23 @@
             "restrictions": ""
           },
           {
+            "id": "000008422007",
+            "name": "SUBDERMAL CYSTS",
+            "flavor": "Triggered by the Hive Mind, dormant cysts within the largest invasionbeasts can disgorge temporary fibroresinous masses that absorb tissue damage and shield the creature’s most vital ganglia.",
+            "cp": 2,
+            "type": "Epic Deed Stratagem",
+            "group": "TYRANIDS - Crusher Stampede",
+            "timing": "oppTurn",
+            "phases": [
+              "shooting",
+              "fight"
+            ],
+            "when": "Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly TYRANIDS MONSTER unit.",
+            "target": "That <b>TYRANIDS MONSTER</b> unit.",
+            "effect": "Attacks that target your unit have -1 <b>D</b> until that enemy unit has attacked.",
+            "restrictions": ""
+          },
+          {
             "id": "000008422006",
             "name": "SWARM-GUIDED SALVOES",
             "flavor": "One cannot hide from a gestalt entity with a million eyes, even in the densest cover.",
@@ -23986,11 +23988,12 @@
             "group": "TYRANIDS - Crusher Stampede",
             "timing": "yourTurn",
             "phases": [
-              "movement"
+              "movement",
+              "charge"
             ],
-            "when": "Your Movement phase.",
-            "target": "One Tyranids Monster unit from your army that has not been selected to move this phase.",
-            "effect": "Until the end of the phase, each time a model in your unit makes a Normal, Advance or Fall Back move, it can move through models (excluding <b>TITANIC</b> models) and sections of terrain features that are 4\" or less in height. When doing so:<ul><li>It can move within Engagement Range of enemy models, but cannot end that move within Engagement Range of them. </li><li>It can also move through sections of terrain features that are more than 4\" in height, but if it does, after its unit has moved, roll one D6: on a 1, your unit is Battle-shocked.</li></ul>",
+            "when": "Your Movement/Charge phase, when a friendly TYRANIDS MONSTER unit is selected to move or declares a charge.",
+            "target": "That <b>TYRANIDS MONSTER</b> unit.",
+            "effect": "Your unit has MOBILE.",
             "restrictions": ""
           }
         ],
@@ -25256,8 +25259,8 @@
             ],
             "when": "Your Command phase.",
             "target": "One World Eaters unit from your army.",
-            "effect": "Select one friendly Blood Legions unit within 6\" of your unit. One destroyed Mounted model, up to D3 destroyed Beast models, or up to D6 destroyed Infantry models are returned to that <b>BLOOD LEGIONS</b> unit with their full wounds remaining.",
-            "restrictions": "This Stratagem cannot be used to return destroyed Character models to Attached units."
+            "effect": "Select one friendly BLOOD LEGIONS unit within 6\" of your unit. One destroyed BLOODCRUSHERS model, up to D3 destroyed FLESH HOUNDS models, or up to D6 destroyed BLOODLETTERS models are returned to that <b>BLOOD LEGIONS</b> unit with their full wounds remaining.",
+            "restrictions": "This <b>stratagem</b> cannot be used to return destroyed Character models to Attached units."
           },
           {
             "id": "000010079007",
